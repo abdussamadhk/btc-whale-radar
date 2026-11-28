@@ -1,26 +1,23 @@
 # Bitcoin Whale Radar
 
-**Bitcoin whale alerts and on-chain monitoring.**
+**Free Bitcoin whale alerts and on-chain monitoring.**
 
-Bitcoin Whale Radar is an independent project focused on monitoring large Bitcoin transactions, exchange wallet activity and notable on-chain movements.
+Bitcoin Whale Radar is an independent, 100% free project that monitors large Bitcoin transactions, exchange wallet activity and notable on-chain movements, and delivers alerts to Telegram.
 
-## Official Telegram Links
+## Official Links
 
+- **Website:** https://abdussamadhk.github.io/btc-whale-radar/
 - **Channel:** https://t.me/BitcoinWhaleRadar
 - **Community Group:** https://t.me/BitcoinWhaleRadarChat
 - **Alert Bot:** https://t.me/BTCWhaleRadar_bot
 
-## Website
-
-https://abdussamadhk.github.io/btc-whale-radar/
-
 ## Features
 
 - Large Bitcoin transaction alerts
-- Exchange wallet activity monitoring where labels are available
+- Exchange and custodian wallet activity where labels are available
 - BTC amounts, estimated USD values and UTC timestamps
-- Public blockchain references
+- Links to Arkham, Blockstream and Mempool for verification
 
 ## Disclaimer
 
-Wallet labels may be incomplete, outdated or inaccurate. A large transfer does not necessarily indicate buying or selling. Bitcoin Whale Radar is independent and is not affiliated with Arkham, exchanges, investment funds or market makers.
+Wallet labels may be incomplete, outdated or inaccurate. A large transfer does not necessarily indicate buying or selling. Bitcoin Whale Radar is independent and is not affiliated with Arkham, exchanges, investment funds or market makers. Nothing here is financial advice.
