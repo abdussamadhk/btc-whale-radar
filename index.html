@@ -3,59 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1020">
-  <title>BTC Whale Radar | Bitcoin Whale & On-Chain Alerts</title>
-  <meta name="description" content="BTC Whale Radar provides automated Bitcoin on-chain transaction alerts, large BTC transfer monitoring, and wallet activity updates through Telegram.">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/btc-whale-radar/">
+  <title>Bitcoin Whale Radar | Bitcoin Whale Alerts & On-Chain Monitoring</title>
+  <meta name="description" content="Bitcoin Whale Radar monitors large Bitcoin transactions, exchange wallet activity and on-chain movements. Join our official Telegram channel and community group for alerts and discussion.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://abdussamadhk.github.io/btc-whale-radar/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="BTC Whale Radar | Bitcoin On-Chain Alerts">
-  <meta property="og:description" content="Follow large Bitcoin transactions and on-chain wallet activity with BTC Whale Radar.">
-  <meta property="og:url" content="https://YOUR-GITHUB-USERNAME.github.io/btc-whale-radar/">
-  <style>
-    :root{color-scheme:dark;--bg:#090e1c;--panel:#111a2d;--line:#26344e;--gold:#f5bd45;--muted:#aab6ca;--white:#f6f8fc}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#263657 0,transparent 48%),var(--bg);color:var(--white);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-    .wrap{max-width:960px;margin:auto;padding:28px 20px 64px}.nav{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.2px}.coin{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#ffe39a,#d58b12);color:#17120a;font-size:24px;font-weight:900;box-shadow:0 0 28px #e9a82d44}
-    .hero{text-align:center;padding:82px 0 56px}.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(38px,7vw,66px);line-height:1.08;margin:16px 0}.hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:750}.primary{background:var(--gold);color:#1a1509}.secondary{border:1px solid var(--line);color:var(--white);background:#111a2d}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:24px 0}.card{background:linear-gradient(150deg,#141f35,#0e1628);border:1px solid var(--line);border-radius:16px;padding:22px}.card h2,.card h3{margin:0 0 8px}.card p{margin:0;color:var(--muted)}.section{margin-top:52px}.section h2{font-size:27px}.section>p{color:var(--muted)}.notice{border-left:3px solid var(--gold);padding:12px 16px;background:#151b29;color:var(--muted);border-radius:0 10px 10px 0}.links a{color:var(--gold)}footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}a:focus{outline:2px solid var(--gold);outline-offset:3px}
-  </style>
+  <meta property="og:title" content="Bitcoin Whale Radar">
+  <meta property="og:description" content="Bitcoin whale alerts, large BTC transactions and on-chain monitoring. Join our Telegram channel and community group.">
+  <meta property="og:url" content="https://abdussamadhk.github.io/btc-whale-radar/">
+  <meta name="theme-color" content="#0b1020">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"BTC Whale Radar","url":"https://YOUR-GITHUB-USERNAME.github.io/btc-whale-radar/","description":"Automated Bitcoin on-chain transaction alerts and wallet activity updates.","sameAs":["https://t.me/BTCWhaleRadar_bot","https://t.me/BitcoinWhaleRadar"]}
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Bitcoin Whale Radar",
+    "url": "https://abdussamadhk.github.io/btc-whale-radar/",
+    "description": "An independent project monitoring large Bitcoin transactions and on-chain activity.",
+    "sameAs": [
+      "https://t.me/BitcoinWhaleRadar",
+      "https://t.me/BitcoinWhaleRadarChat",
+      "https://t.me/BTCWhaleRadar_bot"
+    ]
+  }
   </script>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#121a2d; --line:#26334d; --text:#eef3ff; --muted:#aab6cc; --gold:#f5c451; --blue:#67b7ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:radial-gradient(circle at 80% 0%,#1b2945 0,#0b1020 48%); color:var(--text); line-height:1.65; }
+    .wrap { width:min(960px,92%); margin:auto; padding:42px 0 56px; }
+    header { padding:34px 28px; border:1px solid var(--line); border-radius:22px; background:linear-gradient(135deg,#18243b,#101729); }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2rem,6vw,3.5rem); line-height:1.1; margin:12px 0; }
+    .lead { color:var(--muted); font-size:1.12rem; max-width:700px; }
+    h2 { margin:0 0 10px; font-size:1.35rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:22px 0; }
+    .card { border:1px solid var(--line); background:rgba(18,26,45,.92); border-radius:18px; padding:22px; }
+    .card p { color:var(--muted); margin:8px 0 16px; }
+    a.link { display:inline-block; color:#08111f; background:var(--gold); text-decoration:none; font-weight:750; padding:10px 15px; border-radius:10px; }
+    a.secondary { background:#1d3556; color:#eaf4ff; border:1px solid #34577f; }
+    ul { color:var(--muted); padding-left:22px; }
+    .note { border-left:3px solid var(--gold); padding:12px 16px; color:var(--muted); background:#111a2b; border-radius:0 12px 12px 0; }
+    footer { color:#8290a9; font-size:.9rem; text-align:center; margin-top:28px; }
+  </style>
 </head>
 <body>
   <main class="wrap">
-    <div class="nav"><span class="coin" aria-hidden="true">₿</span><span>BTC WHALE RADAR</span></div>
-    <header class="hero">
-      <div class="eyebrow">Bitcoin On-Chain Monitoring</div>
-      <h1>Track the Moves<br><span style="color:var(--gold)">Behind Bitcoin.</span></h1>
-      <p>BTC Whale Radar shares automated alerts about notable Bitcoin transactions and on-chain wallet activity through Telegram.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://t.me/BitcoinWhaleRadar" rel="me">Join Telegram Channel</a>
-        <a class="btn secondary" href="https://t.me/BTCWhaleRadar_bot">Open Alert Bot</a>
-      </div>
+    <header>
+      <div class="eyebrow">Independent Bitcoin On-Chain Monitoring</div>
+      <h1>Bitcoin Whale Radar</h1>
+      <p class="lead">Monitor large Bitcoin transactions, exchange wallet activity and notable on-chain movements. Follow our Telegram channel for alerts and join the community group for discussion.</p>
     </header>
-    <section class="section">
-      <h2>What BTC Whale Radar monitors</h2>
-      <div class="grid">
-        <article class="card"><h3>₿ Large BTC Transfers</h3><p>Alerts for notable Bitcoin movements that meet the project's configured monitoring rules.</p></article>
-        <article class="card"><h3>↔ Exchange Flows</h3><p>Wallet movements involving identified exchange addresses, where labels are available.</p></article>
-        <article class="card"><h3>◉ Wallet Activity</h3><p>On-chain transaction activity with available wallet and entity labels.</p></article>
-      </div>
+
+    <section class="grid" aria-label="Official Telegram links">
+      <article class="card">
+        <h2>Telegram Channel</h2>
+        <p>Follow official Bitcoin whale alerts, large BTC transfer updates and project announcements.</p>
+        <a class="link" href="https://t.me/BitcoinWhaleRadar" target="_blank" rel="noopener noreferrer">Join the Channel</a>
+      </article>
+      <article class="card">
+        <h2>Community Group</h2>
+        <p>Join the Bitcoin Whale Radar community to discuss alerts, on-chain activity and related updates.</p>
+        <a class="link secondary" href="https://t.me/BitcoinWhaleRadarChat" target="_blank" rel="noopener noreferrer">Join the Group</a>
+      </article>
+      <article class="card">
+        <h2>Telegram Alert Bot</h2>
+        <p>Open the bot to start receiving available Bitcoin whale alert notifications.</p>
+        <a class="link secondary" href="https://t.me/BTCWhaleRadar_bot" target="_blank" rel="noopener noreferrer">Open the Bot</a>
+      </article>
     </section>
-    <section class="section">
-      <h2>How alerts are produced</h2>
-      <p>BTC Whale Radar uses Python automation, publicly available blockchain data sources, and a wallet-label dataset to identify and publish selected transaction alerts to Telegram. Wallet labels can be incomplete or change over time, so users should verify important transactions using the linked blockchain explorer.</p>
-      <div class="notice">A large transfer does not necessarily mean buying or selling. Exchange deposits, withdrawals, internal transfers, and wallet reorganizations can have different explanations.</div>
+
+    <section class="card">
+      <h2>What Bitcoin Whale Radar Tracks</h2>
+      <ul>
+        <li>Large Bitcoin transactions and significant BTC movements</li>
+        <li>Known exchange wallet activity where labels are available</li>
+        <li>Transaction amounts, estimated USD values and UTC timestamps</li>
+        <li>Public blockchain references for further transaction inspection</li>
+      </ul>
     </section>
-    <section class="section links">
-      <h2>Follow BTC Whale Radar</h2>
-      <div class="grid">
-        <article class="card"><h3>Telegram Channel</h3><p>Crypto Whale Alerts</p><p><a href="https://t.me/BitcoinWhaleRadar">t.me/BitcoinWhaleRadar</a></p></article>
-        <article class="card"><h3>Telegram Bot</h3><p>BTCWhaleRadar_bot</p><p><a href="https://t.me/BTCWhaleRadar_bot">t.me/BTCWhaleRadar_bot</a></p></article>
-      </div>
+
+    <section class="card" style="margin-top:16px">
+      <h2>Data and Transparency</h2>
+      <p class="note">Bitcoin Whale Radar is an independent project. It uses publicly available blockchain data and wallet-label datasets. Wallet labels can be incomplete, outdated or inaccurate. A large transfer does not by itself prove buying, selling, accumulation or distribution.</p>
+      <p class="note" style="margin-top:12px">Bitcoin Whale Radar is not affiliated with Arkham, Bitcoin exchanges, investment funds or market makers.</p>
     </section>
-    <footer>© 2026 BTC Whale Radar. Independent community project. Not affiliated with or endorsed by Arkham Intelligence, any exchange, fund, or wallet provider. Blockchain data and labels may be delayed, incomplete, or inaccurate. This website is informational and is not investment advice.</footer>
+
+    <footer>© <span id="year">2026</span> Bitcoin Whale Radar. Independent on-chain monitoring project.</footer>
   </main>
 </body>
 </html>
